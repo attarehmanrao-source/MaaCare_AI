@@ -1,0 +1,16 @@
+[theme]
+
+# Main pink healthcare theme
+primaryColor = "#F8AFC4"
+
+# App background
+backgroundColor = "#FFF7FA"
+
+# Cards / sidebar background
+secondaryBackgroundColor = "#FFFFFF"
+
+# All text color
+textColor = "#000000"
+
+# Font style
+font = "sans serif"
